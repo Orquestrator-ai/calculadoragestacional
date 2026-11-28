@@ -1,0 +1,3 @@
+/* Protege também uma aba com o chunk anterior do aviso no cache. A escolha opcional tem rota própria. */
+html[data-gestacional-entrada="liberada"] section[aria-label="Aviso de cookies"],
+html[data-gestacional-entrada="liberada"] [aria-labelledby="cookie-preferences-title"] { display:none!important; }
