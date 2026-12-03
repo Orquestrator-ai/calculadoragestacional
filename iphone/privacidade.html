@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Privacidade · Calculadora Gestacional</title>
+  <style>:root { color-scheme: light dark; --paper: #faf9f6; --ink: #172d32;
+  --muted: #4a6064; --line: #d1dcd9; --link: #00645d; --card: #ffffff; }
+* { box-sizing: border-box; }
+html { font: 100%/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--paper); color: var(--ink); }
+body { margin: 0 auto; padding: 1.5rem clamp(1rem, 5vw, 3rem) 3rem; max-width: 52rem; }
+a { color: var(--link); text-underline-offset: .2em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 5px; border-radius: 2px; }
+.skip { position: absolute; transform: translateY(-200%); }
+.skip:focus { position: static; display: block; transform: none; }
+header { padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.app-name { font-size: 1.3rem; font-weight: 650; margin: 0; }
+.brand { color: var(--muted); font-size: .9rem; margin: .1rem 0 0; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; margin-top: 1.1rem; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; }
+h1 { font-size: clamp(1.9rem, 6vw, 2.7rem); line-height: 1.2; margin: 2rem 0 .75rem; }
+h2 { font-size: 1.25rem; line-height: 1.4; margin: 2rem 0 .6rem; }
+p { margin: .75rem 0; overflow-wrap: anywhere; }
+.policy-text { white-space: pre-wrap; }
+.metadata { color: var(--muted); font-size: .95rem; }
+.documents { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; }
+.documents li { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.25rem; }
+.documents a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.2rem; font-weight: 600; }
+footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: .5rem; }
+footer a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #132327; --ink: #f2f6f4; --muted: #bdcfca;
+    --line: #415a59; --link: #8be0d3; --card: #1c3034; }
+}
+@media print { .skip, nav { display: none; } body { max-width: none; }
+  :root { --paper: #fff; --ink: #000; --muted: #333; --line: #aaa; --link: #000; } }</style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header>
+    <p class="app-name">Calculadora Gestacional</p>
+    <p class="brand">Orquestrator.ai</p>
+    <nav aria-label="Políticas"><a href="index.html">Todas as políticas</a><a href="uso.html">Uso do aplicativo</a><a href="privacidade.html">Privacidade</a></nav>
+  </header>
+  <main id="conteudo">
+    <article aria-labelledby="document-title" data-document-id="privacidade">
+      <h1 id="document-title">Privacidade</h1>
+      <p class="metadata">Versão <span class="version">1.0</span> · Vigência: <span class="effective-date">09/10/2026</span></p>
+      <p class="introduction policy-text">Esta política descreve como a versão atual da Calculadora Gestacional, por Bauer, trata as informações usadas na calculadora. Os cálculos acontecem no dispositivo, sem cadastro ou transmissão automática para o responsável pelo aplicativo.</p>
+      <section aria-labelledby="privacidade-dados-locais">
+        <h2 id="privacidade-dados-locais">Informações usadas no cálculo</h2>
+        <p class="policy-text">Datas e idade gestacional informadas são processadas localmente para apresentar os resultados e montar o texto para cópia. O aplicativo não solicita nome, documento, endereço ou identificação da paciente.</p>
+        <p class="policy-text">A data atual e o fuso horário do sistema são usados para definir o dia de referência. O aplicativo não solicita acesso à localização, câmera, fotos, contatos, microfone ou dados do app Saúde.</p>
+      </section>
+      <section aria-labelledby="privacidade-retencao">
+        <h2 id="privacidade-retencao">Memória da consulta</h2>
+        <p class="policy-text">Os valores ficam na memória durante a sessão. Não são gravados pelo aplicativo em um histórico permanente nem enviados a um servidor. Colocar o app em segundo plano pode manter a sessão enquanto o sistema conserva o processo ativo; isso não equivale a encerrar o aplicativo.</p>
+        <p class="policy-text">Novo cálculo limpa os campos em uso, mas Desfazer pode recuperar a consulta anterior enquanto essa opção estiver disponível. Quando o processo do aplicativo é encerrado, os valores da sessão não são restaurados pelo app na próxima abertura. Não há uma base de consultas ou conta a excluir.</p>
+      </section>
+      <section aria-labelledby="privacidade-clipboard">
+        <h2 id="privacidade-clipboard">Área de transferência</h2>
+        <p class="policy-text">Ao tocar em Copiar, somente a frase mostrada é escrita na área de transferência do iOS. O aplicativo não lê o conteúdo anterior e não o envia automaticamente a um prontuário ou a outro serviço.</p>
+        <p class="policy-text">A cópia fica fora da memória da consulta: pode permanecer na área de transferência após Novo cálculo ou após fechar o app. Recursos do sistema, como a Área de Transferência Universal, podem disponibilizá-la em outros dispositivos conforme seus ajustes. O aplicativo não controla essa sincronização nem o uso posterior do texto nos aplicativos de destino.</p>
+      </section>
+      <section aria-labelledby="privacidade-coleta">
+        <h2 id="privacidade-coleta">Coleta, publicidade e rastreamento</h2>
+        <p class="policy-text">Esta versão não inclui publicidade, rastreamento, ferramentas de análise de uso ou serviço próprio de coleta automática de falhas. Não transmite os dados digitados, os resultados ou identificadores do dispositivo ao responsável pelo aplicativo ou a terceiros.</p>
+        <p class="policy-text">O iOS e a Apple podem produzir ou compartilhar diagnósticos conforme os ajustes do dispositivo e seus próprios termos. Isso é diferente de uma coleta implementada pela calculadora. Relatórios que você decidir compartilhar com o suporte serão usados para investigar o problema informado.</p>
+      </section>
+      <section aria-labelledby="privacidade-fontes-externas">
+        <h2 id="privacidade-fontes-externas">Links externos</h2>
+        <p class="policy-text">As fontes de metodologia abrem páginas externas no navegador quando você toca em um link. As datas e os resultados da consulta não são acrescentados a esses endereços pelo aplicativo.</p>
+        <p class="policy-text">Ao acessar uma página externa, passam a valer as práticas daquele site e do navegador, que podem tratar informações da conexão. Consulte a política do respectivo serviço.</p>
+      </section>
+      <section aria-labelledby="privacidade-atendimento">
+        <h2 id="privacidade-atendimento">Contato e pedidos de privacidade</h2>
+        <p class="policy-text">Se você enviar uma mensagem ao e-mail abaixo, o responsável pelo aplicativo receberá seu endereço e o conteúdo enviado para responder à solicitação. O aplicativo não preenche nem envia dados da consulta junto com a mensagem.</p>
+        <p class="policy-text">Envie apenas o necessário ao atendimento e use exemplos fictícios. Não envie dados de pacientes, credenciais ou informações clínicas identificáveis. Mensagens de suporte podem ser mantidas pelo tempo necessário ao atendimento e ao cumprimento de obrigações aplicáveis; você pode solicitar esclarecimentos ou exclusão pelo mesmo canal.</p>
+      </section>
+      <section aria-labelledby="privacidade-mudancas">
+        <h2 id="privacidade-mudancas">Mudanças desta política</h2>
+        <p class="policy-text">Esta política deve acompanhar o comportamento da versão instalada. Se novas funções modificarem o tratamento das informações, o texto será revisado, com nova versão e data. As políticas podem ser consultadas novamente pelo botão de informações da calculadora.</p>
+      </section>
+    </article>
+  </main>
+  <footer id="contato" aria-label="Contato">
+    <h2>Contato</h2>
+    <a href="mailto:bauervieiracesar@icloud.com">bauervieiracesar@icloud.com</a>
+  </footer>
+</body>
+</html>
