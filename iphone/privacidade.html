@@ -48,17 +48,17 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
   <main id="conteudo">
     <article aria-labelledby="document-title" data-document-id="privacidade">
       <h1 id="document-title">Privacidade</h1>
-      <p class="metadata">Versão <span class="version">1.0</span> · Vigência: <span class="effective-date">09/10/2026</span></p>
-      <p class="introduction policy-text">Esta política descreve como a versão atual da Calculadora Gestacional, por Bauer, trata as informações usadas na calculadora. Os cálculos acontecem no dispositivo, sem cadastro ou transmissão automática para o responsável pelo aplicativo.</p>
+      <p class="metadata">Versão <span class="version">1.1</span> · Vigência: <span class="effective-date">08/12/2026</span></p>
+      <p class="introduction policy-text">A Calculadora Gestacional processa datas e resultados no iPhone. Você pode usar a calculadora sem conta. A partir da versão 1.1, você pode vincular o iPhone à sua conta Orquestrator. Esta política explica quais dados o app usa quando você escolhe entrar.</p>
       <section aria-labelledby="privacidade-dados-locais">
         <h2 id="privacidade-dados-locais">Informações usadas no cálculo</h2>
         <p class="policy-text">Datas e idade gestacional informadas são processadas localmente para apresentar os resultados e montar o texto para cópia. O aplicativo não solicita nome, documento, endereço ou identificação da paciente.</p>
-        <p class="policy-text">A data atual e o fuso horário do sistema são usados para definir o dia de referência. O aplicativo não solicita acesso à localização, câmera, fotos, contatos, microfone ou dados do app Saúde.</p>
+        <p class="policy-text">A data atual e o fuso horário do sistema definem o dia de referência. O app não acessa localização, câmera, contatos, microfone nem dados do app Saúde. Para escolher uma foto do perfil, o iOS apresenta seu seletor de fotos.</p>
       </section>
       <section aria-labelledby="privacidade-retencao">
         <h2 id="privacidade-retencao">Memória da consulta</h2>
         <p class="policy-text">Os valores ficam na memória durante a sessão. Não são gravados pelo aplicativo em um histórico permanente nem enviados a um servidor. Colocar o app em segundo plano pode manter a sessão enquanto o sistema conserva o processo ativo; isso não equivale a encerrar o aplicativo.</p>
-        <p class="policy-text">Novo cálculo limpa os campos em uso, mas Desfazer pode recuperar a consulta anterior enquanto essa opção estiver disponível. Quando o processo do aplicativo é encerrado, os valores da sessão não são restaurados pelo app na próxima abertura. Não há uma base de consultas ou conta a excluir.</p>
+        <p class="policy-text">Novo cálculo limpa os campos em uso, mas Desfazer pode recuperar a consulta anterior enquanto essa opção estiver disponível. Quando o processo do aplicativo é encerrado, os valores da sessão não são restaurados pelo app na próxima abertura. A conta Orquestrator guarda o perfil e os aparelhos vinculados. O histórico de consultas não faz parte da conta.</p>
       </section>
       <section aria-labelledby="privacidade-clipboard">
         <h2 id="privacidade-clipboard">Área de transferência</h2>
@@ -66,9 +66,21 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
         <p class="policy-text">A cópia fica fora da memória da consulta: pode permanecer na área de transferência após Novo cálculo ou após fechar o app. Recursos do sistema, como a Área de Transferência Universal, podem disponibilizá-la em outros dispositivos conforme seus ajustes. O aplicativo não controla essa sincronização nem o uso posterior do texto nos aplicativos de destino.</p>
       </section>
       <section aria-labelledby="privacidade-coleta">
-        <h2 id="privacidade-coleta">Coleta, publicidade e rastreamento</h2>
-        <p class="policy-text">Esta versão não inclui publicidade, rastreamento, ferramentas de análise de uso ou serviço próprio de coleta automática de falhas. Não transmite os dados digitados, os resultados ou identificadores do dispositivo ao responsável pelo aplicativo ou a terceiros.</p>
-        <p class="policy-text">O iOS e a Apple podem produzir ou compartilhar diagnósticos conforme os ajustes do dispositivo e seus próprios termos. Isso é diferente de uma coleta implementada pela calculadora. Relatórios que você decidir compartilhar com o suporte serão usados para investigar o problema informado.</p>
+        <h2 id="privacidade-coleta">Conta e dispositivo conectado</h2>
+        <p class="policy-text">Quando você solicita o login, usamos Firebase Authentication e Firestore, do Google, para identificar sua conta Orquestrator. Recebemos o nome e o e-mail disponibilizados pelo método de entrada, o identificador da conta e os provedores vinculados. A Apple pode fornecer um endereço de retransmissão quando você escolhe ocultar o e-mail.</p>
+        <p class="policy-text">Com sua autorização, registramos um identificador aleatório desta instalação, o app Calculadora Gestacional, a plataforma iOS, a versão e o horário da última confirmação. Você pode consultar e remover esse registro na sua conta. Administradores autorizados podem consultar os registros de dispositivos. O horário indica a última confirmação, e não presença em tempo real.</p>
+        <p class="policy-text">A identificação serve ao funcionamento da conta. Dados da DUM, ultrassom, anotações, resultados e conteúdo copiado não são enviados ao Orquestrator, ao Firebase nem aos provedores de login. A Calculadora não usa identificadores de publicidade, publicidade direcionada ou rastreamento entre empresas.</p>
+        <p class="policy-text">Firebase Authentication pode processar diagnósticos técnicos do serviço, declarados pelo SDK como não vinculados à identidade. Ao abrir a entrada da Apple, Google ou GitHub, o provedor autentica a pessoa conforme sua própria política. O Orquestrator usa a identidade confirmada para o perfil e a sessão.</p>
+      </section>
+      <section aria-labelledby="privacidade-foto-perfil">
+        <h2 id="privacidade-foto-perfil">Avatar e foto de perfil</h2>
+        <p class="policy-text">Você pode escolher um dos 16 avatares da casa, uma foto disponibilizada pelo provedor de login ou uma imagem da sua galeria. A foto da galeria só é enviada depois da sua confirmação. O app a recorta, reduz e regrava sem localização e sem os metadados da imagem original.</p>
+        <p class="policy-text">A imagem enviada fica reservada à sua conta para aparecer no perfil do Orquestrator. Uma foto de Google ou GitHub que você escolher é carregada do respectivo provedor. Você pode substituir a foto por outra ou voltar a um avatar.</p>
+      </section>
+      <section aria-labelledby="privacidade-excluir-conta">
+        <h2 id="privacidade-excluir-conta">Sair, remover o dispositivo e excluir a conta</h2>
+        <p class="policy-text">Em Minha conta, Sair deste iPhone remove a sessão local. A confirmação da remoção remota depende de internet. Se desinstalar sem sair ou sair sem conexão, o registro da última confirmação pode continuar visível até ser removido na Home do Orquestrator ou até a exclusão da conta.</p>
+        <p class="policy-text">Excluir conta Orquestrator exige nova autenticação e se aplica à conta compartilhada com os demais serviços. A operação remove o login, perfil, fotos enviadas, dispositivos e registros de acesso vinculados. Para apenas deixar de identificar este aparelho, use Sair deste iPhone.</p>
       </section>
       <section aria-labelledby="privacidade-fontes-externas">
         <h2 id="privacidade-fontes-externas">Links externos</h2>
@@ -82,7 +94,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
       </section>
       <section aria-labelledby="privacidade-mudancas">
         <h2 id="privacidade-mudancas">Mudanças desta política</h2>
-        <p class="policy-text">Esta política deve acompanhar o comportamento da versão instalada. Se novas funções modificarem o tratamento das informações, o texto será revisado, com nova versão e data. As políticas podem ser consultadas novamente pelo botão de informações da calculadora.</p>
+        <p class="policy-text">Esta política deve acompanhar o comportamento da versão instalada. Se novas funções modificarem o tratamento das informações, o texto será revisado, com nova versão e data. Na versão 1.1, toque no ícone de perfil e em Sobre o cálculo para consultar as políticas. A versão 1.0 oferece esse acesso pelo botão de informações.</p>
       </section>
     </article>
   </main>
